@@ -1,8 +1,4 @@
-> 参考资料<br>
-> 1.《计算机网络：自顶向下方法》<br>
-> 2. [【城】网络高手让你断网的方法竟是...如何预防？(ARP协议与攻击防护)](https://www.bilibili.com/video/BV1B3PxeKEsV?vd_source=b51eb5e008b294966f12953b4f210acf)<br>
-> 3. [中科大郑烇、杨坚全套《计算机网络（自顶向下方法 第7版，James F.Kurose，Keith W.Ross）》课程](https://www.bilibili.com/video/BV1JV411t7ow?vd_source=b51eb5e008b294966f12953b4f210acf)<br>
-> 4. 谢希仁《计算机网络》
+> 参考资料<br>1.《计算机网络：自顶向下方法》<br>2. [【城】网络高手让你断网的方法竟是...如何预防？(ARP协议与攻击防护)](https://www.bilibili.com/video/BV1B3PxeKEsV?vd_source=b51eb5e008b294966f12953b4f210acf)<br>3. [中科大郑烇、杨坚全套《计算机网络（自顶向下方法 第7版，James F.Kurose，Keith W.Ross）》课程](https://www.bilibili.com/video/BV1JV411t7ow?vd_source=b51eb5e008b294966f12953b4f210acf)<br>4. 谢希仁《计算机网络》
 
 ## 写在前面的话
 

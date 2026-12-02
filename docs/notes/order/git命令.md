@@ -26,6 +26,8 @@ git commit -m "feat: first commit"
 ```bash
 git remote add origin <URL>        # HTTPS 或 SSH
 git remote -v                      # 查看已配置的远程
+
+git remote set-url origin <URL>    # 换源
 ```
 
 4. 推送 & 拉取
